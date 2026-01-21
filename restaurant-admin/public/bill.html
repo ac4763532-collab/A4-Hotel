@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Admin — Bills</title>
+  <link rel="stylesheet" href="admin.css" />
+</head>
+<body>
+  <header class="admin-header">
+    <h1>FINAL BILLS</h1>
+    <div class="controls">
+      <a href="admin.html"><button type="button">Back to Orders</button></a>
+      <button type="button" id="clearAllBillsBtn">Clear All Bills</button>
+    </div>
+  </header>
+  <main id="app">
+    <div class="orders-container" id="billsContainer"></div>
+  </main>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script src="bill.js"></script>
+</body>
+</html>

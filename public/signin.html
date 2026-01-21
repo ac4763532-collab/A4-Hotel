@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sign in</title>
+    <link rel="stylesheet" href="signin.css">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="logo"><a href="index.html">A4 HOTEL.</a></div>
+    </header>
+    <div class="sign_in">
+      <div class="first_name">
+        <label for="F_name">Fist Name : </label>
+        <input type="text" placeholder="Enter Fist Name" id="F_name" />
+      </div>
+      <div class="last_name">
+        <label for="L_name">Last Name : </label>
+        <input type="text" placeholder="Enter Fist Name" id="L_name" />
+      </div>
+      <div class="pho_no">
+        <label for="p_no">Phone Number :</label>
+        <input type="tel" id="p_no" placeholder="Enter phone number" inputmode="numeric" pattern="[0-9]{10}" maxlength="10" autocomplete="tel" required />
+      </div>
+      <div class="email_id">
+        <label for="e_id">Email id : </label>
+        <input type="email" id="e_id" placeholder="Enter email" autocomplete="email" required />
+      </div>
+      <div class="container" id="pass">
+        <label for="input">Password : </label>
+      <input type="text" name="" id="input" placeholder="Enter password" />
+      <div class="output" >
+        <spa class="" id="poutput"></spa>
+      </div>
+    </div>
+    <div class="sign_in_btn">
+      <a href="#">Sign in</a>
+    </div>
+    <div style="margin-top:8px;">
+        <p>Already have an account? <a href="index.html#login">Login</a></p>
+    </div>
+    </div>
+    <script src="sign_in.js"></script>
+  </body>
+</html>

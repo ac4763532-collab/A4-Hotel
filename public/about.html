@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About</title>
+  <link rel="stylesheet" href="about.css" />
+
+</head>
+
+<body>
+  <header class="navbar">
+    <div class="logo"><a href="index.html">A4 HOTEL.</a></div>
+  </header>
+  <div class="slider">
+    <div class="slides">
+      <div class="slide">
+        <img src="/slidimage/slid1.jpeg" alt="Slide 1" />
+        <h2>Welcome to A4 HOTEL – Luxury Redefined</h2>
+      </div>
+      <div class="slide">
+        <img src="/slidimage/slid2.jpeg" alt="Slide 2" />
+        <h2>Elegant Rooms with Scenic Views</h2>
+      </div>
+      <div class="slide">
+        <img src="/slidimage/slid3.jpeg" alt="Slide 3" />
+        <h2>Fine Dining & World-Class Cuisine</h2>
+      </div>
+      <div class="slide">
+        <img src="/slidimage/slid4.jpeg" alt="Slide 4" />
+        <h2>Relax by the Poolside Paradise</h2>
+      </div>
+      <div class="slide">
+        <img src="/slidimage/slid5.jpg" alt="Slide 5" />
+        <h2>Lavish International Hotel</h2>
+      </div>
+    </div>
+  </div>
+  <section class="reviews">
+    <h3>Guest Reviews</h3>
+    <div class="reviews_list" id="reviewsList"></div>
+  </section>
+
+  <footer class="footer">
+    <div class="rating-section">
+      <h3>Rate our Hotel:</h3>
+      <div class="stars">
+        <span class="star" data-value="1">&#9733;</span>
+        <span class="star" data-value="2">&#9733;</span>
+        <span class="star" data-value="3">&#9733;</span>
+        <span class="star" data-value="4">&#9733;</span>
+        <span class="star" data-value="5">&#9733;</span>
+      </div>
+    </div>
+
+    <div class="comment-section">
+      <h3>Leave a comment:</h3>
+      <input type="text" id="commentName" placeholder="Your name" />
+      <textarea id="commentBox" rows="4" placeholder="Your thoughts..."></textarea>
+      <button id="commentSubmit">Submit</button>
+      <ul id="commentsList" class="comment_list"></ul>
+    </div>
+  </footer>
+  <script>
+    const slides = document.querySelector(".slides");
+    const images = slides.querySelectorAll("img");
+    const totalSlides = images.length;
+    let index = 0;
+
+    function showNextSlide() {
+      const slideWidth = images[0].clientWidth;
+      index = (index + 1) % totalSlides;
+      slides.style.transform = `translateX(-${index * slideWidth}px)`;
+    }
+
+    setInterval(showNextSlide, 3000);
+
+    // Rating logic
+    const stars = document.querySelectorAll(".star");
+    stars.forEach((star) => {
+      star.addEventListener("click", () => {
+        stars.forEach((s) => s.classList.remove("active"));
+        star.classList.add("active");
+        alert(`You rated this ${star.dataset.value} stars!`);
+      });
+    });
+
+    function starsFromRating(n) {
+      const s = Math.max(0, Math.min(5, Number(n || 0)));
+      return '★★★★★'.slice(0, s) + '☆☆☆☆☆'.slice(0, 5 - s);
+    }
+    async function loadReviewData() {
+      try {
+        const res = await fetch('review.json', { cache: 'no-store' });
+        const data = await res.json();
+        const reviews = Array.isArray(data.reviews) ? data.reviews : [];
+        const comments = Array.isArray(data.comments) ? data.comments : [];
+        const rlist = document.getElementById('reviewsList');
+        rlist.innerHTML = '';
+        reviews.forEach((rv, i) => {
+          const row = document.createElement('div');
+          row.className = 'review_item slide-in';
+          row.style.animationDelay = (i * 80) + 'ms';
+          row.innerHTML = `
+              <img class="avatar" src="${rv.image || ''}" alt="${rv.name || 'Guest'}"/>
+              <div class="review_body">
+                <div class="review_head"><strong>${rv.name || 'Guest'}</strong><span class="stars_show">${starsFromRating(rv.rating)}</span></div>
+                <p>${rv.text || ''}</p>
+              </div>
+            `;
+          rlist.appendChild(row);
+        });
+        const clist = document.getElementById('commentsList');
+        clist.innerHTML = '';
+        comments.forEach((c, i) => {
+          const li = document.createElement('li');
+          li.className = 'comment_item slide-in';
+          li.style.animationDelay = (i * 80) + 'ms';
+          const when = c.time ? new Date(c.time).toLocaleString() : '';
+          li.innerHTML = `
+              <div class="avatar icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
+                  <path d="M12 12c2.761 0 5-2.686 5-6s-2.239-6-5-6-5 2.686-5 6 2.239 6 5 6zm0 2c-3.866 0-7 3.582-7 8h2c0-3.309 2.239-6 5-6s5 2.691 5 6h2c0-4.418-3.134-8-7-8z"/>
+                </svg>
+              </div>
+              <div class="comment_body">
+                <div class="comment_head"><strong>${c.name || 'Guest'}</strong><span class="comment_time">${when}</span></div>
+                <p>${c.text || ''}</p>
+              </div>
+            `;
+          clist.appendChild(li);
+        });
+      } catch (e) {
+        // silent
+      }
+    }
+    document.addEventListener('DOMContentLoaded', loadReviewData);
+    document.getElementById('commentSubmit').addEventListener('click', () => {
+      const nameEl = document.getElementById('commentName');
+      const box = document.getElementById('commentBox');
+      const name = (nameEl.value || '').trim() || 'Guest';
+      const text = (box.value || '').trim();
+      if (!text) { alert('Please enter a comment before submitting.'); return; }
+      const clist = document.getElementById('commentsList');
+      const li = document.createElement('li');
+      li.className = 'comment_item slide-in';
+      li.innerHTML = `
+          <div class="avatar icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
+              <path d="M12 12c2.761 0 5-2.686 5-6s-2.239-6-5-6-5 2.686-5 6 2.239 6 5 6zm0 2c-3.866 0-7 3.582-7 8h2c0-3.309 2.239-6 5-6s5 2.691 5 6h2c0-4.418-3.134-8-7-8z"/>
+            </svg>
+          </div>
+          <div class="comment_body">
+            <div class="comment_head"><strong>${name}</strong><span class="comment_time">${new Date().toLocaleString()}</span></div>
+            <p>${text}</p>
+          </div>`;
+      clist.prepend(li);
+      nameEl.value = ''; box.value = '';
+    });
+  </script>
+</body>
+
+</html>

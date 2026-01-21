@@ -1,0 +1,58 @@
+[
+  {
+    "email": "ac4763532@gmail.com",
+    "passwordHash": "$2a$10$lokP2GS4xk2mdCXItXeqcu0X0RwWIeLuSb1S1KQxOIv7ut0INjpui",
+    "firstName": "Abhi",
+    "lastName": "Chavan",
+    "phone": "7676939490"
+  },
+  {
+    "email": "apchavan047@gmail.com",
+    "passwordHash": "$2a$10$ZWvtxev.rlK91o959UNms.9QSS8bUBmZzB8q6Jb2uBfSTJD2Cdm8G",
+    "firstName": "kumar",
+    "lastName": "Chavan",
+    "phone": "9734847615"
+  },
+  {
+    "email": "kunalulgekar@gmail.com",
+    "passwordHash": "$2a$10$xLd78TvPduUKnqVRsBmp2OkyJLMOxX8JcH0w6OPxLAqWOt2gkC6Rq",
+    "firstName": "kunal",
+    "lastName": "ulgekar",
+    "phone": "9380842425"
+  },
+  {
+    "email": "adityakadam8296@gmail.cam",
+    "passwordHash": "Aditya@2005",
+    "firstName": "aditya",
+    "lastName": "Kadam",
+    "phone": "8296533947"
+  },
+  {
+    "email": "andu123@gmail.com",
+    "passwordHash": "$2a$10$7wIUjHJsPACkJ6b4I18UB.RIKkaCK9M4eB1UFCtMnAGGqdIwijUCC",
+    "firstName": "anand",
+    "lastName": "kumar",
+    "phone": "7676939490"
+  },
+  {
+    "email": "abhishekb8951@gmail.com",
+    "passwordHash": "$2a$10$/Wp1wzqMEuH8trKyo986CeZpvT3PfS8gN.HMTm4Z54vCa5jsPN.hO",
+    "firstName": "Abhishek",
+    "lastName": "B",
+    "phone": "8951824275"
+  },
+  {
+    "email": "patilanandpatil181@gmail.com",
+    "passwordHash": "$2a$10$peOnvmQztCeYxzThYHxfPe.Qy0Ighc7qcELHIn5o6XSa3GBc2jP72",
+    "firstName": "Anand",
+    "lastName": "Patil",
+    "phone": "8792534970"
+  },
+  {
+    "email": "pgp.mit",
+    "passwordHash": "$2a$10$TbdeefKKIpgxDkK4a89smuh3XIjr55G/at9FqVN5cAZC8G3w/5kFW",
+    "firstName": "prasanna",
+    "lastName": "patil",
+    "phone": "97432027177777777777777"
+  }
+]

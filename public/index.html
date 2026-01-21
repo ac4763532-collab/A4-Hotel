@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="Style.css" />
+    <link rel="stylesheet" href="menu.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="logo"><a href="#">A4 HOTEL.</a></div>
+      <div class="navlist">
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="servic.html">Service</a>
+      </div>
+      <div class="desktop-action">
+        <div class="cart cart_btn cart-login" >
+          <i class="fa-solid fa-cart-flatbed-suitcase"></i>
+          <div class="cart-value">0</div>
+        </div>
+        <div class="login-btn cart-login log_in_btn">
+          <i class="fa-solid fa-circle-user">&nbsp</i>
+          &nbsp
+          <h3>Login</h3>
+        </div>
+        <div class="homeburger"></div>
+      </div>
+    </header>
+    <main>
+      <div class="container-1">
+        <div class="hotel-about">
+          <h1>Enjoy Your <br/>To Delicious</h1>
+          <h1 class="color-text"> <br />&nbsp;Food</h1>
+        </div>
+        <div class="about-para">
+          <p>
+            we will fill your tummy with delicious <br>food with good quality
+          </p>
+        </div>
+         
+        <div class="social-links">
+          <div class="order-btn cart-login"><a href="menu.html">order.now</a></div>
+          <a href="https://www.instagram.com/chavan.abhi_45/" target="_blank"
+            ><i href="" class="fa-brands fa-square-instagram"></i
+          ></a>
+          <a href="https://www.facebook.com/abhi.chavan.127201" target="_blank"
+            ><i class="fa-brands fa-facebook"></i
+          ></a>
+          <a href="https://www.facebook.com/abhi.chavan.127201" target="_blank"
+            ><i class="fa-brands fa-square-x-twitter"></i
+          ></a>
+          <a href="https://www.facebook.com/abhi.chavan.127201" target="_blank"
+            ><i class="fa-brands fa-square-twitter"></i
+          ></a>
+          
+        </div>
+      </div>
+      <div class="container-2">
+        <img src="/Images/Anand.jpg" alt="" />
+      </div>
+      <div class="cart_tap">
+        <h2>Your CART</h2>
+        <div class="cart_list">
+          <!-- <div class="cart_item">
+            <div class="cart_img">
+              <img src="Images/burger.png" alt="">
+            </div>
+            <div class="cart_item_name">
+              <h4>Burger aknks kwndlkwndlkw wkc</h4>
+              <h4 class="cart_bill">0.00RS</h4>
+            </div>
+            <div class="quntity_btn">
+              <a href="#">
+                <i class="fa-solid fa-minus"></i>
+              </a>
+              <h4 class="quntity">1</h4>
+              <a href="#">
+                <i class="fa-solid fa-plus"></i>
+              </a>
+            </div> 
+          </div> -->
+          
+        </div>
+        <div>
+          <div id="output"></div>
+          <div class="cart_total">
+            <h4>Total:</h4>
+            <h4 class="total_bill">000</h4>
+          </div>
+        </div>
+        <div class="container">
+          <h2>Enter a tabel number (0–50)</h2>
+          <input type="number" id="numberInput" min="0" max="50" />
+          <button onclick="displayNumber()">Submit</button>
+          <div class="cart_btn">
+          <a href="#" class="btn close_btn">Close</a>
+          <a href="#" class="btn order_btn" id="order_btn">Check Out</a>
+          <a href="/admin/bill.html" class="btn final_bill_btn">Final Bill</a>
+        </div>
+        </div>
+      
+    </main>
+
+  <div class="log">
+  <div class="login_container" id="loginForm">
+    <h2>Login</h2>
+    <div class="form_group">
+      <label for="email">Email:</label>
+      <input type="text" id="email" placeholder="Enter your email" />
+    </div>
+    <div class="form_group">
+      <label for="password">Password:</label>
+      <input type="password" id="password" placeholder="Enter your password" />
+    </div>
+    <button class="login_btn" onclick="handleLogin()">Login</button>
+    <div class="message" id="loginMessage"></div>
+    <div class="signin_page">
+      <a href="signin.html">sign in</a>
+    </div>
+  </div>
+  </div>
+    <!-- <footer class="footer">
+      <div class="about">
+        <p >our services</p>
+        <h2>HOW DOES IT WORK?</h1>
+      </div>
+      <div class="service-img">
+        <div>
+          <img src="/Images/easy-to-order.png" alt="">
+          <h2>EASY TO ORDER</h1>
+          <p>You only need few step to order</p>
+        </div>
+        <div>
+          <img src="/Images/fast-delivery.png" alt="">
+          <h2>FAST DELIVERY</h1>
+          <p>You only need few step to order</p>
+        </div>
+        <div>
+          <img src="/Images/best-quality.png" alt="">
+          <h2>BEST QUALITY</h1>
+          <p>You only need few step to order</p>
+        </div>
+      </div>
+    </footer> -->
+    <!-- jsPDF for generating printable bills -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="main.js"></script>
+  </body>
+</html>

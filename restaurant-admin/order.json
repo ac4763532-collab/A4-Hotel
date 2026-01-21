@@ -1,0 +1,106 @@
+[
+  {
+    "invoiceNo": "INV-1763440162202",
+    "createdAt": "2025-11-18T04:29:22.202Z",
+    "tableNo": "5",
+    "subtotal": 278,
+    "gst": 13.9,
+    "total": 291.9,
+    "items": [
+      {
+        "id": 5,
+        "name": "Noodles with tofu",
+        "price": 199,
+        "quantity": 1
+      },
+      {
+        "id": 6,
+        "name": "Plate of risotto with vegetables",
+        "price": 79,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "invoiceNo": "INV-1763381813427",
+    "createdAt": "2025-11-17T12:16:53.427Z",
+    "tableNo": "5",
+    "subtotal": 398,
+    "gst": 19.900000000000002,
+    "total": 417.9,
+    "items": [
+      {
+        "id": 3,
+        "name": "veggie burger",
+        "price": 199,
+        "quantity": 1
+      },
+      {
+        "id": 5,
+        "name": "Noodles with tofu",
+        "price": 199,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "invoiceNo": "INV-1763223337735",
+    "createdAt": "2025-11-15T16:15:37.735Z",
+    "tableNo": "5",
+    "subtotal": 497,
+    "gst": 24.85,
+    "total": 521.85,
+    "items": [
+      {
+        "id": 2,
+        "name": "Burgar",
+        "price": 99,
+        "quantity": 1
+      },
+      {
+        "id": 3,
+        "name": "veggie burger",
+        "price": 199,
+        "quantity": 1
+      },
+      {
+        "id": 5,
+        "name": "Noodles with tofu",
+        "price": 199,
+        "quantity": 1
+      }
+    ],
+    "paid": true,
+    "paidAt": "2025-11-15T16:15:47.991Z",
+    "paymentMethod": "UPI",
+    "paymentRef": "hrjtmkyukyk"
+  },
+  {
+    "invoiceNo": "INV-1763222859206",
+    "createdAt": "2025-11-15T16:07:39.206Z",
+    "tableNo": "6",
+    "subtotal": 497,
+    "gst": 24.85,
+    "total": 521.85,
+    "items": [
+      {
+        "id": 2,
+        "name": "Burgar",
+        "price": 99,
+        "quantity": 1
+      },
+      {
+        "id": 3,
+        "name": "veggie burger",
+        "price": 199,
+        "quantity": 1
+      },
+      {
+        "id": 5,
+        "name": "Noodles with tofu",
+        "price": 199,
+        "quantity": 1
+      }
+    ]
+  }
+]

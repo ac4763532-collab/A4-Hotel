@@ -1,0 +1,286 @@
+main {
+  height: 100%;
+  justify-content: center;
+}
+
+.veg {
+  height: auto;
+  justify-content: center;
+  background-color: #fff6f6;
+  border: solid #833233 2px;
+  border-radius: 20px;
+  height: auto;
+  padding: 20px;
+  margin: 70px;
+}
+
+.veg>h2 {
+  background-color: #000000;
+  color: white;
+  margin: 10px auto;
+  padding: 5px;
+  width: 130px;
+}
+
+.dises {
+  display: grid;
+  grid-template-columns: auto auto auto auto auto;
+  gap: 20px;
+}
+
+.item {
+  width: 500px;
+  height: 1000px;
+  display: grid;
+  max-width: 200px;
+  height: auto;
+  background-color: #ffe5e5;
+  border-radius: 20px;
+  border: solid #833233 1px;
+  margin: 20px auto;
+  padding: 30px;
+}
+
+.item>img {
+  width: 90px;
+  height: 90px;
+  border-radius: 100%;
+  box-shadow: -2px 7px 15px 1px #6a6464;
+  width: 100px;
+  margin: 10px auto;
+}
+
+.item>button {
+  width: 90px;
+  height: 30px;
+  margin-top: 10px;
+  position: relative;
+  bottom: 0;
+  left: 30px;
+  padding: 5px;
+  background-color: #833233;
+  border-radius: 30px;
+  cursor: pointer;
+}
+
+.item>h2 {
+  text-align: center;
+  font-weight: bold;
+  font-size: 20px;
+  margin-left: 5px;
+}
+
+.item>p {
+  margin-left: 20px;
+  font-size: 20px;
+}
+
+.cart_tap {
+  background-color: #ffe5e5;
+  min-width: 300px;
+  inset: 0 -500px 0 auto;
+  padding-block: 10px;
+  height: 100%;
+  position: fixed;
+  box-shadow: -1px 1px 17px 6px #b6b4b4;
+  ;
+  z-index: 1101;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  transition: .2s ease-in-out;
+}
+
+.cart_tap_activa {
+  inset: 0 0 0 auto;
+}
+
+.cart_tap>h2 {
+  background: #833233;
+  padding: 4px;
+  border-radius: 5px;
+}
+
+.cart_list {
+  overflow: auto;
+  flex: 1;
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  /* Leave space so last cart item isn't hidden behind sticky total bar */
+  padding-bottom: 56px;
+  position: relative;
+}
+
+.cart_list::-webkit-scrollbar {
+  width: 0;
+}
+
+.cart_list.cart_item:nth-child(even) {
+  background-color: #833233;
+}
+
+.cart_item {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+  transition: all .3s ease-in-out;
+}
+
+.slid_item {
+  transform: translateX(50%);
+}
+
+.cart_img>img {
+  width: 50px;
+  border-radius: 100%;
+  height: 50px;
+}
+
+.quntity_btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.quntity_btn>a {
+  padding: 15px;
+}
+
+.cart_item_name {
+  text-align: center;
+  padding: 3px;
+  width: 150px;
+  height: auto;
+}
+
+.cart_total {
+  display: flex;
+  height: auto;
+  margin-bottom: 2px;
+  background-color: #833233;
+  justify-content: center;
+  text-align: center;
+  padding: 8px;
+  width: 100%;
+  position: sticky;
+  bottom: 0;
+  z-index: 2;
+}
+
+.cart_btn {
+  width: 100%;
+  margin: 20px 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+/* Normalize spacing for buttons inside cart action area */
+.cart_btn .btn {
+  margin-left: 0;
+}
+
+.btn {
+  position: relative;
+  text-decoration: none;
+  color: white;
+  background-color: black;
+  padding: 8px 4px;
+  margin-left: 30px;
+  border-radius: 10px;
+}
+
+.btn:hover {
+  background-color: #833233;
+}
+
+/* Final Bill button: inherit Admin button styles */
+.final_bill_btn { margin-left: 12px; }
+
+@media (max-width: 900px) {
+  .veg {
+    margin: 30px 20px;
+  }
+
+  .dises {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  main {
+    padding: 10px;
+  }
+
+  .veg {
+    margin: 20px 10px;
+    padding: 14px;
+  }
+
+  .veg>h2 {
+    width: auto;
+    font-size: 18px;
+    padding: 6px 10px;
+  }
+
+  .dises {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .item {
+    max-width: 100%;
+    padding: 16px;
+    margin: 10px auto;
+  }
+
+  .item>img {
+    width: 80px;
+    height: 80px;
+  }
+
+  .item>h2 {
+    font-size: 16px;
+  }
+
+  .item>p {
+    font-size: 14px;
+    margin-left: 0;
+  }
+
+  .item>button {
+    left: 0;
+    width: 100%;
+  }
+
+  /* Cart panel becomes full width overlay on mobile */
+  .cart_tap {
+    min-width: 100vw;
+    inset: 0 -100% 0 auto;
+  }
+
+  .cart_tap_activa {
+    inset: 0 0 0 auto;
+  }
+
+  .cart_list {
+    width: 100%;
+    padding: 0 10px;
+  }
+
+  .cart_btn {
+    width: 100%;
+    display: flex;
+    gap: 10px;
+  }
+
+  .btn {
+    margin-left: 0;
+    flex: 1;
+    text-align: center;
+  }
+}

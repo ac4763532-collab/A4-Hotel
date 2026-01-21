@@ -1,0 +1,13 @@
+restaurant-admin
+├── public
+│   ├── admin
+│   │   ├── index.html
+│   │   ├── admin.css
+│   │   └── admin.js
+│   ├── menu.html
+│   ├── menu.css
+│   └── main.js
+├── assets
+│   └── styles
+│       └── common.css
+└── README.md

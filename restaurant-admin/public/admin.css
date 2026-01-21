@@ -1,0 +1,129 @@
+:root {
+  --bg: #ffe5e5;
+  --card: #ffffff;
+  --accent: #833233;
+  --accent-hover: #a94442;
+  --muted: #666;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  background: var(--bg);
+  color: #222;
+}
+.admin-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 18px;
+  background: var(--bg);
+  border-bottom: 1px solid #f3cccc;
+}
+.admin-header .logo a {
+  text-decoration: none;
+  color: var(--accent);
+  font-weight: 700;
+}
+.btn {
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-left: 8px;
+}
+.btn:hover {
+  background: var(--accent-hover);
+}
+.controls {
+  padding: 12px 18px;
+}
+#searchOrder {
+  width: 100%;
+  max-width: 420px;
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+.orders-container {
+  padding: 18px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 14px;
+}
+.order-card {
+  background: var(--card);
+  padding: 12px;
+  border-radius: 8px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
+}
+.order-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+.order-meta {
+  font-size: 13px;
+  color: var(--muted);
+}
+.items-list {
+  margin: 8px 0;
+  padding: 0;
+  list-style: none;
+  max-height: 160px;
+  overflow: auto;
+}
+.items-list li {
+  display: flex;
+  justify-content: space-between;
+  padding: 6px 0;
+  border-bottom: 1px dashed #eee;
+  font-size: 14px;
+}
+.order-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 10px;
+}
+.order-actions .btn.secondary {
+  background: #eee;
+  color: #111;
+}
+.loading {
+  color: var(--muted);
+}
+.no-orders {
+  color: var(--muted);
+  padding: 20px;
+}
+
+/* Admin login overlay */
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.4);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+.loginBox {
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  width: 320px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.15);
+}
+.loginBox h2 { margin: 0 0 12px; color: var(--accent); }
+.loginBox label { display: block; margin: 10px 0; font-size: 14px; }
+.loginBox input, .loginBox select { width: 100%; padding: 8px; border: 1px solid #ddd; border-radius: 6px; }
+.loginBox .actions { margin-top: 12px; text-align: right; }
+.loginBox button { background: var(--accent); }
+.loginBox button:hover { background: var(--accent-hover); }
+.loginBox .hint { color: var(--muted); font-size: 12px; margin-top: 8px; }

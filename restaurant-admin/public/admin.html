@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Admin — Orders</title>
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+    <header class="admin-header">
+        <h1>ORDERS</h1>
+        <div class="controls">
+            <input id="searchOrder" type="search" placeholder="Search by invoice, date, table..." />
+            <button id="enableVoiceBtn">Enable Voice</button>
+            <button id="testVoiceBtn">Test Voice</button>
+            <a href="bill.html"><button id="billsBtn" type="button">Bills</button></a>
+            <button id="logoutBtn">Logout</button>
+        </div>
+    </header>
+
+    <main id="app">
+        <div class="orders-container" id="ordersContainer"></div>
+    </main>
+
+    <!-- simple login overlay (client-side) -->
+    <div id="loginOverlay" class="overlay">
+        <form id="loginForm" class="loginBox">
+            <h2>Admin Login</h2>
+            <label>
+                Role
+                <select id="role">
+                    <option value="admin">admin</option>
+                    <option value="co">co</option>
+                </select>
+            </label>
+            <label>
+                Password
+                <input id="password" type="password" required />
+            </label>
+            <div class="actions">
+                <button type="submit">Enter</button>
+            </div>
+            <p class="hint">Access restricted to roles: admin, co</p>
+        </form>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js" integrity="sha512-YkGm4S/O6wIla9eX8Wz1p0pqgyGmBK4D3Jlt5N1t3y2X6tH0dUz+H+W2rQd2nYkB+sw3v8T3Xo9O1hW2DqX6Vw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="admin.js"></script>
+</body>
+</html>

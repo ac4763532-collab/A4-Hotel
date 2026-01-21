@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Menu</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="Style.css" />
+    <link rel="stylesheet" href="menu.css" />
+  </head>
+
+  <body>
+    <header class="navbar">
+      <div class="logo"><a href="index.html">A4 HOTEL.</a></div>
+      <div class="navlist">
+        <h2>Menu List</h2>
+      </div>
+      <div class="desktop-action">
+        <div class="cart cart_btn cart-login">
+          <i class="fa-solid fa-cart-flatbed-suitcase"></i>
+          <div class="cart-value">0</div>
+        </div>
+        <a class="login-btn cart-login admin_btn" href="/restaurant-admin/public/admin.html" >
+          <h3>Admin</h3>
+        </a>
+        <a href="#" class="login-btn cart-login final_bill_btn" style="margin-left:10px">Bill</a>
+        <div class="homeburger"></div>
+      </div>
+    </header>
+    <main>
+      <div class="veg">
+        <h2 style="width: 70px">VEG</h2>
+        <div class="dises"></div>
+        <h2>NON-VEG</h2>
+        <div class="dises dises2"></div>
+      </div>
+      <div class="cart_tap">
+        <h2>Your CART</h2>
+        <div class="cart_list">
+          <!-- <div class="cart_item">
+            <div class="cart_img">
+              <img src="Images/burger.png" alt="">
+            </div>
+            <div class="cart_item_name">
+              <h4>Burger aknks kwndlkwndlkw wkc</h4>
+              <h4 class="cart_bill">0.00RS</h4>
+            </div>
+            <div class="quntity_btn">
+              <a href="#">
+                <i class="fa-solid fa-minus"></i>
+              </a>
+              <h4 class="quntity">1</h4>
+              <a href="#">
+                <i class="fa-solid fa-plus"></i>
+              </a>
+            </div> 
+          </div> -->
+          
+        </div>
+        <div>
+          <div id="output"></div>
+          <div class="cart_total">
+            <h4>Total:</h4>
+            <h4 class="total_bill">000</h4>
+          </div>
+        </div>
+        <div class="container">
+          <h2>Enter a tabel number (0–50)</h2>
+          <input type="number" id="numberInput" min="0" max="50" />
+          <button onclick="displayNumber()">Submit</button>
+          <div class="cart_btn">
+          <a href="#" class="btn close_btn">Close</a>
+          <a href="#" class="btn order_btn" id="order_btn">Check Out</a>
+        </div>
+        </div>
+      </div>
+    </main>
+    <script src="main.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  </body>
+</html>
